@@ -1,0 +1,21 @@
+# Python environments and caches
+venv/
+.venv/
+ai_env/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Credentials and logs
+.env
+.env.*
+*.log
+
+# Local datasets, trained weights, and checkpoints
+data/
+datasets/
+model/
+checkpoints/
+*.safetensors
+*.pt
+*.pth
